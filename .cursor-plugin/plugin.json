@@ -1,0 +1,17 @@
+{
+  "name": "otis",
+  "version": "0.4.0",
+  "description": "Free business records through your AI: clients, work, expenses, invoices, payments, timers, business settings, tax settings and export.",
+  "author": {
+    "name": "Otisbase"
+  },
+  "homepage": "https://otisbase.com/skills",
+  "repository": "https://github.com/otisbase/otis-grok-plugin",
+  "license": "MIT",
+  "keywords": [
+    "otis",
+    "otisbase",
+    "otis-mcp"
+  ],
+  "logo": "assets/logo.png"
+}
